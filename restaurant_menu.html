@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rosie's Teat to Table</title>
+  
+  <style>
+
+    body {text-align:left;}
+
+    #menu, #order-form, h1, ul {color:darkgreen;}
+
+    .item, label {color:darkblue;}
+
+    footer {font-size:smaller; color:grey; text-align:right;}
+
+    hr {border-style:dashed; color:lightgray;}
+
+    .price {font-size:larger; font-weight:bold}
+
+  </style>
+</head>
+<body>
+  <header>
+      <h1>Rosie's Teat to Table</h1>
+      <img id="header-img" src="https://i.imgur.com/h5pnfHi.jpeg" width="250" alt="Rosie's Teat to Table">
+      <nav>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#order-form">Order Form</a></li>
+        </ul>
+      </nav>
+  </header>
+<hr>
+  <section id="menu">
+
+    <h2>Menu</h2>
+
+    <article><h3 class="item">Rosie's Fresh Milk</h3>
+      <img src="https://mydiagnostics.in/cdn/shop/articles/img-1748326586409.jpg?v=1748327918" width="250" alt="A Glass of Rosie's Fresh Milk">
+      <p>Try our FAMOUS FRESH Rosie Milk! Freshly gathered from Rosie's teat, delivered to your table.<br>
+      <em class="price">$5.00</em>
+      </p>
+      </article>
+
+    <article><h3 class="item">Rosie's Creamy Mac-n-Cheese</h3>
+      <img src="https://www.pressurecookrecipes.com/wp-content/uploads/2022/12/instant-pot-mac-and-cheese.jpg" width="250" alt="A bowl of Rosie's mac-n-cheese">
+      <p>Your favorite comfort food, Rosie-fied. Made with fresh Rosie milk - you'll never try a mac-n-cheese quite like this!<br>
+      <em class="price">$15.00</em>
+      </p>
+    </article>
+
+    <article><h3 class="item">Rosie-O's Cereal</h3>
+      <img src="https://roundeyesupply.com/cdn/shop/files/156596598.jpg?v=1711857746&width=1080" width="250" alt="A bowl of Rosie-O's cereal with Rosie milk">
+      <p>Rosie's famous branded cereal - Rosie-O's! Served with Rosie milk, or your choice of dairy-free alternatives.<br>
+      <em class="price">$10.00</em>
+      </p>
+    </article>
+  
+  </section>
+<hr>
+
+<section id="order-form">
+    <h2>Place Your Order</h2>
+
+    <form>
+      <label>Name for the order: <input type="text" required></label><br><br>
+      <em>I would like to order....</em><br><br>
+      <label>Rosie's Fresh Milk: <input type="number" min="0" max="50"></label><br>
+      <label>Rosie's Creamy Mac-n-Cheese: <input type="number" min="0" max="50"></label><br>
+      <label>Rosie-O's Cereal: <input type="number" min="0" max="50"></label><br><br>
+      <em>Please include the following with my order:</em><br><br>
+      <label><input type="checkbox">Utensils</label><br>
+      <label><input type="checkbox">A SPECIAL souvenir Rosie cup <em>(additional $5.00)</em></label><br><br>
+      <label><input type="submit" value="Go to Checkout"></label>
+
+
+    </form>
+  </section>
+<hr>
+<footer>
+  <p>Made with love by Cheeseheadfondue, inspired by Rosie, my precious cat.</p>
+</footer>
+</body>
+</html>
